@@ -5,7 +5,7 @@ let currentStock = 1600
 let reorderLevel = 1000 
 let targetStock = 2000 
 let weeklyDemand = 1000 
-let supplierLeadTimeWeeks = 1 
+CONST SUPPLIERLEADTIMEWEEKS = 1 
 
 //Calculate Inventory Metrics 
 weeksOfCover = weeklyDemand > 0 ? currentStock / weeklyDemand : Infinity 
@@ -16,4 +16,7 @@ reorderNow = currentStock <= reorderLevel || weeksOfCover < supplierLeadTimeWeek
 
 //Print to Console 
 console.log(`Item Name: ${itemName}`) 
-console.log(`Weeks of Cover ${weeksOfCover}`)
+console.log(`Weeks of Cover: ${weeksOfCover}`) 
+console.log(`Reorder now: ${reorderNow}`) 
+console.log(`Recommended Reorder Quantity: ${reorderQuantity}`)
+console.log(`Estimated Reorder Cost: ${estimatedReorderCost}`) 
