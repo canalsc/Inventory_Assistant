@@ -1,0 +1,1 @@
+I am tracking an item’s current stock, demand, and target levels, then computing whether to reorder, how many units, and the estimated cost through the use of Javascript

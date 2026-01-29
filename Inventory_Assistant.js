@@ -16,7 +16,7 @@ reorderNow = currentStock <= reorderLevel || weeksOfCover < SUPPLIERLEADTIMEWEEK
 
 //Print to Console 
 console.log(`Item Name: ${itemName}`) 
-console.log(`Weeks of Cover: ${weeksOfCover}`) 
+console.log(`Weeks of Cover: ${weeksOfCover.toFixed(2)}`) 
 console.log(`Reorder now: ${reorderNow}`) 
 console.log(`Recommended Reorder Quantity: ${reorderQuantity}`)
-console.log(`Estimated Reorder Cost: ${estimatedReorderCost}`) 
+console.log(`Estimated Reorder Cost: $${estimatedReorderCost.toFixed(2)}`) 
